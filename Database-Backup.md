@@ -16,6 +16,8 @@ Make sure the database is created. If not, run the following command in PostgreS
 CREATE DATABASE mumtmis_test;
 ```
 
+Then run this command in Shell.
+
 ```
 psql -U postgres -p 5443 -h localhost -d mumtmis_test < mumtmis_dev20190703.pgsql
 ```
