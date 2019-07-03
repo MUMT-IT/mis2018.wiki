@@ -1,7 +1,25 @@
-# Backup data from pg container
+# Backup data from pg container as plain text
 
-Use **pg_dump** command to backup data and schema (backup data only fails to restore due to circular references). Flag --exclude-data-table to exclude **alembic_version** table.
+### Export data
+Use **pg_dump** command to backup data and schema (backup data only fails to restore due to circular references). Flag --exclude-table-data to exclude **alembic_version** table.
+
 
 ```
-docker exec -i mis2018_pg_1 pg_dump -U postgres --exclude-data-table=alembic-version -d mumtmis_dev > mumtmis_dev20190703.pgsql
+docker exec -i mis2018_pg_1 pg_dump -U postgres --exclude-table-data=alembic-version -d mumtmis_dev > mumtmis_dev20190703.pgsql
 ```
+
+### Restore data using ***psql*** command.
+
+Make sure the database is created. If not, run the following command in PostgreSQL.
+
+```
+CREATE DATABASE mumtmis_test;
+```
+
+```
+psql -U postgres -p 5443 -h localhost -d mumtmis_test < mumtmis_dev20190703.pgsql
+```
+
+# Backup data from pg container as tar file.
+
+Use ***pg_dump*** and ***pg_restore***.
