@@ -5,7 +5,7 @@ Use **pg_dump** command to backup data and schema (backup data only fails to res
 
 
 ```
-docker exec -i mis2018_pg_1 pg_dump -U postgres --exclude-table-data=alembic-version -d mumtmis_dev > mumtmis_dev20190703.pgsql
+docker exec -i mis2018_pg_1 pg_dump -U postgres -d mumtmis_dev > mumtmis_dev20190703.pgsql
 ```
 
 ### Restore data using ***psql*** command.
@@ -27,7 +27,7 @@ psql -U postgres -p 5443 -h localhost -d mumtmis_test < mumtmis_dev20190703.pgsq
 Use ***pg_dump*** and ***pg_restore***.
 
 ```
-docker exec -i mis2018_pg_1 pg_dump -U postgres --exclude-table-data=alembic_version -F t -d mumtmis_dev > mumtmis_dev20190703.tar
+docker exec -i mis2018_pg_1 pg_dump -U postgres -F t -d mumtmis_dev > mumtmis_dev20190703.tar
 ```
 
 
