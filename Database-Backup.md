@@ -5,7 +5,7 @@ Use **pg_dump** command to backup data and schema (backup data only fails to res
 
 
 ```
-docker exec -i mis2018_pg_1 pg_dump -U postgres -d mumtmis_dev > mumtmis_dev20190703.pgsql
+docker exec -i mis2018_pg_1 pg_dump -U postgres -d mumtmis_dev | gzip -9 > mumtmis_dev20190703.pgsql
 ```
 
 ### Restore data using ***psql*** command.
@@ -19,7 +19,7 @@ CREATE DATABASE mumtmis_test;
 Then run this command in Shell.
 
 ```
-psql -U postgres -p 5443 -h localhost -d mumtmis_test < mumtmis_dev20190703.pgsql
+gunzip < mumtmis_dev20190703.pgsql | psql -U postgres -p 5443 -h localhost -d mumtmis_test
 ```
 
 # Backup data from pg container as tar file.
