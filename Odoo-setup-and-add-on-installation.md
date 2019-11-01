@@ -8,6 +8,10 @@
 
 เพื่อทำการ initialize ฐานข้อมูลและสร้าง admin account และเพิ่ม path สำหรับ addons จากนั้นไปหน้าเว็บที่ port 8069 เพื่อทำการติดตั้งต่อไป
 
+สำหรับการพัฒนาระบบเพื่อความสะดวกสามารถเพิ่ม development option ได้ดังนี้
+
+`$ odoo -d odooweb -w ***** -r odoo --db_host=db --addons-path=/mnt/extra-addons --dev=all`
+
 ## การติดตั้ง custom module
 
 รันคำสั่งต่อไปนี้หลังจากเพิ่ม module ใน addons path แล้ว
