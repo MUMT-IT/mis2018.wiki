@@ -1,0 +1,15 @@
+## การสำรองข้อมูลด้วยคำสั่ง pg_dump
+
+`$ pg_dump -Fc --no-owner mumtmis_db > mumtmis_db.dump`
+
+จากนั้น upload ไฟล์ไปที่ AWS S3 bucket
+
+ปรับ permission ให้สามารถถึงได้จาก public โดยคลิกที่ชื่อไฟล์ และคลิกปุ่ม Make Public ในหน้าแท็บ overview
+
+## นำเข้าฐานข้อมูลด้วยคำสั่ง pg_restore
+
+`$ heroku pg:backups:restore 'https://mumtmis.s3.xxxx.xxxx.xxx/mumtmis_db.dump' DATABASE_URL`
+
+จากนั้นสามารถเข้าดูข้อมูลด้วยคำสั่ง
+
+`$ heroku pg:psql`
