@@ -1,6 +1,6 @@
 ## การสำรองข้อมูลด้วยคำสั่ง pg_dump
 
-`$ pg_dump -Fc --no-owner mumtmis_db > mumtmis_db.dump`
+`$ pg_dump -Fc --no-owner mumtmis_db > mumtmis_db_$(date +%Y%m%d%H%M).dump`
 
 จากนั้น upload ไฟล์ไปที่ AWS S3 bucket
 
@@ -8,7 +8,7 @@
 
 ## นำเข้าฐานข้อมูลด้วยคำสั่ง pg_restore
 
-`$ heroku pg:backups:restore 'https://mumtmis.s3.xxxx.xxxx.xxx/mumtmis_db.dump' DATABASE_URL`
+`$ heroku pg:backups:restore 'https://mumtmis.s3.xxxx.xxxx.xxx/mumtmis_db_xxxxxxxxxxx.dump' DATABASE_URL`
 
 จากนั้นสามารถเข้าดูข้อมูลด้วยคำสั่ง
 
