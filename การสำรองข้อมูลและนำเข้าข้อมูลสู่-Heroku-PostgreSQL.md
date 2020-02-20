@@ -1,4 +1,4 @@
-## การสำรองข้อมูลด้วยคำสั่ง pg_dump
+## การสำรองข้อมูลด้วยคำสั่ง pg_dump เพื่อนำข้อมูลเข้าจาก local ไปที่ Heroku
 
 `$ pg_dump -Fc --no-owner mumtmis_db > mumtmis_db_$(date +%Y%m%d%H%M).dump`
 
@@ -13,3 +13,19 @@
 จากนั้นสามารถเข้าดูข้อมูลด้วยคำสั่ง
 
 `$ heroku pg:psql`
+
+## การสำรองข้อมูลจาก Heroku สู่ local database
+
+`$ heroku pg:backups:capture`
+
+`$ heroku pg:backups:download`
+
+`$ mv latest.dump $(date +%Y-%m-%d-%T).dump`
+
+### สร้างฐานข้อมูลหากยังไม่มี
+
+`$ createdb mumtmis_latest.dump`
+
+จากนั้นนำข้อมูลเข้าฐานข้อมูล
+
+`pg_restore -d mumtmis_latest --no-acl --no-owner <file.dump>`
