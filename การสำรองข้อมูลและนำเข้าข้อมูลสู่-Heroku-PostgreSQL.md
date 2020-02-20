@@ -28,4 +28,4 @@
 
 จากนั้นนำข้อมูลเข้าฐานข้อมูล
 
-`pg_restore -d mumtmis_latest --no-acl --no-owner <file.dump>`
+`$ pg_restore -d mumtmis_latest --no-acl --no-owner <file.dump>`
