@@ -20,11 +20,11 @@
 
 `$ heroku pg:backups:download`
 
-`$ mv latest.dump $(date +%Y-%m-%d-%T).dump`
+`$ mv latest.dump $(date +%Y%m%d%T).dump`
 
 ### สร้างฐานข้อมูลหากยังไม่มี
 
-`$ createdb mumtmis_latest.dump`
+`$ createdb mumtmis_latest`
 
 จากนั้นนำข้อมูลเข้าฐานข้อมูล
 
