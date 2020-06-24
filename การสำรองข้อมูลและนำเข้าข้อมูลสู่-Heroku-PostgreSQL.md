@@ -16,14 +16,21 @@
 
 ## การสำรองข้อมูลจาก Heroku สู่ local database
 
-`$ heroku pg:backups:capture`
+`$ heroku pg:backups:capture -a mumtmis`
 
-`$ heroku pg:backups:download`
+`$ heroku pg:backups:download -a mumtmis`
+
+หากต้องการเปลี่ยนชื่อไฟล์ตามวันที่และเวลาให้ใช้คำสั่งนี้
 
 `$ mv latest.dump mumtmis_db_$(date +%Y%m%d%T).dump`
 
 ### สร้างฐานข้อมูลหากยังไม่มี
 
+`$ createdb mumtmis_latest`
+
+### หากต้องการลบฐานข้อมูลที่มีแล้วเพื่อสร้างใหม่ใช้คำสั่ง
+
+`$ dropdb mumtmis_latest`
 `$ createdb mumtmis_latest`
 
 จากนั้นนำข้อมูลเข้าฐานข้อมูล
