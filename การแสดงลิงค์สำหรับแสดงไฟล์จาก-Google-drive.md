@@ -1,5 +1,4 @@
-# การแสดงลิงค์สำหรับแสดงไฟล์จาก Google drive
-
+## ใช้ pydrive library สำหรับการเชื่อมต่อกับ Google drive
 
 ```Python
 from pydrive.drive import GoogleDrive
