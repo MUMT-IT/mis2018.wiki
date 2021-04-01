@@ -15,3 +15,13 @@ Merge to the master branch.
 ```
 $ git merge upstream/master
 ```
+
+```
+$ git commit -m 'merged from upstream'
+```
+
+### Do not forget to upgrade the database.
+
+```
+$ flask db upgrade
+```
