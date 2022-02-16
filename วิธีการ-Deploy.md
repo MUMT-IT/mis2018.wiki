@@ -61,6 +61,7 @@ Check master and origin to match
 $ git log;
 ```
 Pull request to GitHub
+
 Merge pull request
 
 Fetch upstream 
@@ -72,7 +73,9 @@ Check the differences
 $ git diff upstream/master;
 ```
 If edit model database
+
 Do backup database
+
 Push origin
 ```
 $ git push;
