@@ -1,6 +1,7 @@
 ### How to deploy command.
 
 Make sure the database is backup. 
+```
 How to backup database
 ```
 $ heroku pg:backups:capture -a mumtmis;
