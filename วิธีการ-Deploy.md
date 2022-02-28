@@ -27,14 +27,14 @@ $ dropdb -U postgres mumtmis;
 $ createdb -U postgres mumtmis;
 ```
 ```
-$ ;
+$ pg_restore -U postgres --no-acl --no-owner -d mumtmis latest.dump;
 ```
 ```
 $ git push heroku master;
 ```
 If not add
 ```
-$ git remote add heroku https://heroku.com/mumtmis.git;
+$ git remote add heroku https://git.heroku.com/mumtmis.git;
 ```
 ```
 $ git remote -v;
