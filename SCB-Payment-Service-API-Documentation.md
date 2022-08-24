@@ -22,7 +22,8 @@ A user must contact the administrator and request a client ID and secret for his
 |client_id|String|Yes||
 |client_secret|String|Yes||
 |Response|
-|access_token|String||
+|access_token|String||A short-lived token for accessing a protected endpoint|
+|refresh_token|String||Used for getting a new access token|
 
 # Acquire a refreshed access token
 
