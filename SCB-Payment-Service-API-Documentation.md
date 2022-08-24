@@ -24,6 +24,21 @@ A user must contact the administrator and request a client ID and secret for his
 |Response|
 |access_token|String||
 
+# Acquire a refreshed access token
+
+|API name|Login|
+|---------|---------|
+|Method|POST|
+|URL|```{BASE_URL}/scb_payment/api/v1.0/refresh```|
+
+|Request parameters|Data type|Required|Description|
+|-------|-------------|-----------|-------------|
+|Header|
+|Content type| application/json|||
+|Authorization|String|Yes|Bearer {refresh_token}|
+|Response|
+|access_token|String||
+
 # Testing Login with an access token
 
 |API name|Login Testing|
@@ -35,7 +50,7 @@ A user must contact the administrator and request a client ID and secret for his
 |-------|-------------|-----------|-------------|
 |Header|
 |Content type| application/json|||
-|Authorization| Bearer {access_token}|||
+|Authorization|String|Yes| Bearer {access_token}|
 |Response|
 |logged_in_as|json||
 
@@ -51,10 +66,10 @@ A user must contact the administrator and request a client ID and secret for his
 |-------|-------------|-----------|-------------|
 |Header|
 |Content type| application/json|||
-|Authorization| Bearer {access_token}|||
+|Authorization|String|Yes| Bearer {access_token}|
 |Request body|
 |amount|String|Yes||
 |ref1|String|Yes||
 |ref2|String|Yes||
 |Response|
-|data.qrImage|String||
+|data.qrImage|String|Base 64 encoded|
