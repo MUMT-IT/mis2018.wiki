@@ -88,8 +88,8 @@ A user must contact the administrator and request a client ID and secret for his
 
 |Request parameters|Data type|Required|Description|
 |-------|-------------|-----------|-------------|
-|resCode|String||Fix:00|
-|resDesc|String||Fix:success|
-|transactionId|String||Echo "transactionId" value from Payment Confirmation|
+|resCode|String|Yes|Fix:00|
+|resDesc|String|Yes|Fix:success|
+|transactionId|String|Yes|Echo "transactionId" value from Payment Confirmation|
 |confirmId|String||Optional|
 
