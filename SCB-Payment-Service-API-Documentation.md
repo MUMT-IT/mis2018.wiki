@@ -58,7 +58,7 @@ A user must contact the administrator and request a client ID and secret for his
 
 # Create QR Code for payment
 
-|API name|Login Testing|
+|API name|Create QR Code|
 |---------|---------|
 |Method|POST|
 |URL|```{BASE_URL}/scb_payment/api/v1.0/qrcode/create```|
