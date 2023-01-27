@@ -77,3 +77,20 @@ A user must contact the administrator and request a client ID and secret for his
 |service|String|Yes||
 |Response|
 |data.qrImage|String|Base 64 encoded|
+
+
+# Confirm payment
+
+|API name|Login Testing|
+|---------|---------|
+|Method|GET|
+|URL|```{BASE_URL}/scb_payment/api/v1.0/payment-confirm```|
+
+|Request parameters|Data type|Required|Description|
+|-------|-------------|-----------|-------------|
+|Header|
+|Content type| application/json|||
+|Authorization|String|Yes| Bearer {access_token}|
+|Response|
+|logged_in_as|json||
+
