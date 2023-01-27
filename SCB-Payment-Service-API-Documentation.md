@@ -79,18 +79,17 @@ A user must contact the administrator and request a client ID and secret for his
 |data.qrImage|String|Base 64 encoded|
 
 
-# Confirm payment
+# Confirm payment response
 
-|API name|Login Testing|
+|API name|Confirm Payment|
 |---------|---------|
 |Method|GET|
 |URL|```{BASE_URL}/scb_payment/api/v1.0/payment-confirm```|
 
 |Request parameters|Data type|Required|Description|
 |-------|-------------|-----------|-------------|
-|Header|
-|Content type| application/json|||
-|Authorization|String|Yes| Bearer {access_token}|
-|Response|
-|logged_in_as|json||
+|resCode|String||Fix:00|
+|resDesc|String||Fix:success|
+|transactionId|String||Echo "transactionId" value from Payment Confirmation|
+|confirmId|String||Optional|
 
