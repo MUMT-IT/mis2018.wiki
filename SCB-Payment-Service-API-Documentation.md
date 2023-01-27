@@ -103,9 +103,10 @@ A user must contact the administrator and request a client ID and secret for his
 |Request parameters|Data type|Required|Description|
 |-------|-------------|-----------|-------------|
 |Header|
+|Content type| application/json|||
 |resourceOwnerId|String|Yes|The system identifier, use the value of apikey|
 |requestUId|String|Yes|A unique identifier the client can generate to track the current request call|
-|authorization|String|Yes|OAuth token obtained after the user has provided consent and the authorized partner calls the /v1/oauth/token endpoint to retrieve this token|
+|authorization|String|Yes|Bearer {access_token}|
 |Query String|
 |transRef|String|Yes|Transaction Slip ID|
 |sendingBank|String|Yes|Use 014|
