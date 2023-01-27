@@ -27,7 +27,7 @@ A user must contact the administrator and request a client ID and secret for his
 
 # Acquire a refreshed access token
 
-|API name|Login|
+|API name|Refresh|
 |---------|---------|
 |Method|POST|
 |URL|```{BASE_URL}/scb_payment/api/v1.0/refresh```|
@@ -91,5 +91,20 @@ A user must contact the administrator and request a client ID and secret for his
 |resCode|String|Yes|Fix:00|
 |resDesc|String|Yes|Fix:success|
 |transactionId|String|Yes|Echo "transactionId" value from Payment Confirmation|
+|confirmId|String||Optional|
+
+# Slip Verification of a QR 30
+
+|API name|Verify Slip|
+|---------|---------|
+|Method|GET|
+|URL|```{BASE_URL}/scb_payment/verify-slip```|
+
+|Request parameters|Data type|Required|Description|
+|-------|-------------|-----------|-------------|
+|Header|
+|resourceOwnerId|String|Yes|Fix:00|
+|requestUId|String|Yes|Fix:success|
+|authorization|String|Yes|Echo "transactionId" value from Payment Confirmation|
 |confirmId|String||Optional|
 
