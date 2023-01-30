@@ -72,9 +72,9 @@ A user must contact the administrator and request a client ID and secret for his
 |amount|String|Yes||
 |ref1|String|Yes||
 |ref2|String|Yes||
-|customer1|String|Yes||
-|customer2|String|Yes||
-|service|String|Yes||
+|customer1|String|||
+|customer2|String|||
+|service|String|||
 |Response|
 |data.qrImage|String|Base 64 encoded|
 
