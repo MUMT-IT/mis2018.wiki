@@ -37,6 +37,7 @@
 สร้างตารางสำหรับ Postgres extension
 
 `psql mumtmis_latest -c "CREATE SCHEMA IF NOT EXISTS heroku_ext"`
+
 `psql mumtmis_latest -c "ALTER database mumtmis_latest SET search_path TO heroku_ext,public"`
 
 จากนั้นนำข้อมูลเข้าฐานข้อมูล
