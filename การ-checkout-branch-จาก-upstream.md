@@ -10,3 +10,5 @@
 
 
 `$ git checkout -b performance upstream/performance`
+
+`$ git push --set-upstream origin performance`
