@@ -1,9 +1,12 @@
 สมมติว่าเราต้องการ checkout branch ชื่อ performance จาก upstream repository ให้ดำเนินการดังนี้
 
-เริ่มจากการ fetch จาก upstream
+1. ลบ branch ที่เคย fetch มาก่อนหน้านี้ (ถ้ามี)
 
-`$ git fetch upstream`
 
-จากนั้น checkout
+`$ git branch -D performance`
 
-`$ git checkout --track upstream/performance`
+
+2. จากนั้น checkout upstream branch
+
+
+`$ git checkout -b performance upstream/performance`
