@@ -132,4 +132,20 @@ If the inquired transaction is successfully paid, the service will return transa
 |billerId|String|Yes|Use 099400015837862|
 |reference1|String|Yes|Reference Number 1 , up to 20 characters|
 
+# Check Payment.
+
+|API name|Check Payment|
+|---------|---------|
+|Method|GET|
+|URL|```{BASE_URL}/scb_payment/api/v1.0/check-payment```|
+
+|Request parameters|Data type|Required|Description|
+|-------|-------------|-----------|-------------|
+|Header|
+|Content type| application/json|||
+|transactionDate|String|Yes|Format: yyyy-MM-dd|
+|reference1|String|Yes|Reference Number 1 , up to 20 characters|
+|reference2|String|Yes|Reference Number 2 , up to 20 characters|
+
+
 
