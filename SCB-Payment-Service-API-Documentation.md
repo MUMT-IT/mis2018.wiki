@@ -124,8 +124,8 @@ A user must contact the administrator and request a client ID and secret for his
 |Header|
 |Content type| application/json|||
 |Authorization|String|Yes| Bearer {access_token}|
-|reference1|String|Yes|Reference Number 1 , up to 20 characters|
-|reference2|String|Yes|Reference Number 2 , up to 20 characters|
+|ref1|String|Yes|Reference Number 1 , up to 20 characters|
+|ref2|String|Yes|Reference Number 2 , up to 20 characters|
 
 
 
