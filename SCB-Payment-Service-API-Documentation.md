@@ -126,9 +126,7 @@ A user must contact the administrator and request a client ID and secret for his
 |Authorization|String|Yes| Bearer {access_token}|
 |ref1|String|Yes|Reference Number 1 , up to 20 characters|
 |ref2|String|Yes|Reference Number 2 , up to 20 characters|
-|eventCode|String|Yes|00300100 - Thai QR Code Tag 30 (C Scan B)|
-|transactionDate|String|Yes|Format: yyyy-MM-dd|
-|billerId|String|Yes|Required if: eventCode = 00300100|
+
 
 
 
