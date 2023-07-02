@@ -111,9 +111,6 @@ A user must contact the administrator and request a client ID and secret for his
 |transRef|String|Yes|Transaction Slip ID|
 |sendingBank|String|Yes|Use 014|
 
-# Payment Transaction Inquiry. 
-If the inquired transaction is successfully paid, the service will return transaction detail to partner.
-
 
 # Check Payment.
 
