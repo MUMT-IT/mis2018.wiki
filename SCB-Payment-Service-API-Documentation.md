@@ -114,23 +114,6 @@ A user must contact the administrator and request a client ID and secret for his
 # Payment Transaction Inquiry. 
 If the inquired transaction is successfully paid, the service will return transaction detail to partner.
 
-|API name|Transaction Inquiry|
-|---------|---------|
-|Method|GET|
-|URL|```{BASE_URL}/scb_payment/transaction_inquiry```|
-
-|Request parameters|Data type|Required|Description|
-|-------|-------------|-----------|-------------|
-|Header|
-|Content type| application/json|||
-|resourceOwnerId|String|Yes|The system identifier, use the value of apikey|
-|requestUId|String|Yes|A unique identifier the client can generate to track the current request call|
-|authorization|String|Yes|Bearer {access_token}|
-|Query String|
-|eventCode|String|Yes|Use 00300100|
-|transactionDate|String|Yes|Format: yyyy-MM-dd|
-|billerId|String|Yes|Use 099400015837862|
-|reference1|String|Yes|Reference Number 1 , up to 20 characters|
 
 # Check Payment.
 
