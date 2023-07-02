@@ -127,7 +127,7 @@ A user must contact the administrator and request a client ID and secret for his
 |ref1|String|Yes|Reference Number 1 , up to 20 characters|
 |ref2|String|Yes|Reference Number 2 , up to 20 characters|
 |eventCode|String||00300100 - Thai QR Code Tag 30 (C Scan B)|
-|transactionDate|||String|Format: yyyy-MM-dd|
+|transactionDate|String||Format: yyyy-MM-dd|
 |billerId|String||Required if: eventCode = 00300100|
 
 
