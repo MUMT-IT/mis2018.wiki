@@ -126,7 +126,6 @@ If the inquired transaction is successfully paid, the service will return transa
 |-------|-------------|-----------|-------------|
 |Header|
 |Content type| application/json|||
-|transactionDate|String|Yes|Format: yyyy-MM-dd|
 |reference1|String|Yes|Reference Number 1 , up to 20 characters|
 |reference2|String|Yes|Reference Number 2 , up to 20 characters|
 
