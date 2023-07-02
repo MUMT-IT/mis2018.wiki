@@ -121,6 +121,9 @@ A user must contact the administrator and request a client ID and secret for his
 
 |Request parameters|Data type|Required|Description|
 |-------|-------------|-----------|-------------|
+|Header|
+|Content type| application/json|||
+|Authorization|String|Yes| Bearer {access_token}|
 |reference1|String|Yes|Reference Number 1 , up to 20 characters|
 |reference2|String|Yes|Reference Number 2 , up to 20 characters|
 
