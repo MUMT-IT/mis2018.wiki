@@ -104,7 +104,7 @@ A user must contact the administrator and request a client ID and secret for his
 |-------|-------------|-----------|-------------|
 |Header|
 |Content type| application/json|||
-|resourceOwnerId|String|Yes|The system identifier, use the value of apikey|
+|resourceOwnerId|String|Yes|The system identifier, use the value of api key|
 |requestUId|String|Yes|A unique identifier the client can generate to track the current request call|
 |authorization|String|Yes|Bearer {access_token}|
 |Query String|
