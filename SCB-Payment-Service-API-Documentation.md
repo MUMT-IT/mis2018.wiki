@@ -75,6 +75,7 @@ A user must contact the administrator and request a client ID and secret for his
 |customer1|String|||
 |customer2|String|||
 |service|String|||
+|expire_datetime|String format 'YYYY-MM-DD HH:mm:ss'||Default to 24 weeks from the current date at 00:00:00.|
 |Response|
 |data.qrImage|String|Base 64 encoded|
 
