@@ -1,0 +1,1 @@
+[Heroku PostgreSQL with Power BI and Refresh](https://www.reddit.com/r/Heroku/comments/iqtqsq/connect_heroku_postgresql_to_power_bi/)
