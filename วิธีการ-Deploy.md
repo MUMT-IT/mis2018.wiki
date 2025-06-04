@@ -1,83 +1,60 @@
-### How to deploy command. Make sure the database is backup. 
+# How to deploy to the test and production server.
 
-How to backup database
+Add a remote server.
+
+### Production server
+
 ```
-$ heroku pg:backups:capture -a mumtmis;
+$ git remote add heroku_prod https://git.heroku.com/mumtmis.git;
 ```
-How to download database
+
+### Test server
+
 ```
-$ heroku pg:backups:download -a mumtmis;
+$ git remote add heroku_test https://git.heroku.com/mumtmis-test-only.git;
 ```
-Create and Drop Database
-```
-$ psql -U postgres;
-```
-```
-$ \l;
-```
-```
-$ \q;
-```
-```
-$ dropdb -U postgres mumtmis;
-```
-```
-$ createdb -U postgres mumtmis;
-```
-```
-$ pg_restore -U postgres --no-acl --no-owner -d mumtmis latest.dump;
-```
-```
-$ git push heroku master;
-```
-If not add
-```
-$ git remote add heroku https://git.heroku.com/mumtmis.git;
-```
+
+Check if the remote is available.
+
 ```
 $ git remote -v;
 ```
-```
-$ git push heroku master;
-```
-Update on cloud
-```
-$ heroku run flask db upgrade;
-```
-Go to website
-```
-$ git add;
-```
-```
-$ git commit;
-```
-```
-$ git push;
-```
-Check master and origin to match
-```
-$ git log;
-```
-Pull request to GitHub
 
-Merge pull request
+Update the branch from the remote repo. (optional)
 
-Fetch upstream 
 ```
-$ git fetch upstream master;
+$ git fetch upstream master
+$ git merge upstream/master
 ```
-Check the differences
-```
-$ git diff upstream/master;
-```
-If edit model database
 
-Do backup database
+Check if there is any fork in database migration.
 
-Push origin
 ```
-$ git push;
+$ flask db heads
 ```
+
+Merge heads (if any) and upgrade to test the merge.
+
 ```
-$ git push heroku master;
+$ flask db merge heads
+$ flask db upgrade
+```
+
+Commit the database version.
+
+```
+$ git add migrations/versions/....py
+$ git commit -m 'merged database heads'
+```
+
+Push to the test server.
+
+```
+$ git push heroku_test master;
+```
+
+Update the database on the server.
+
+```
+$ heroku run  --remote heroku_test flask db upgrade
 ```
