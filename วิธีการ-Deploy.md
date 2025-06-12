@@ -56,5 +56,5 @@ $ git push heroku_test master;
 Update the database on the server.
 
 ```
-$ heroku run --remote heroku_test flask db upgrade
+$ heroku run flask db upgrade --remote heroku_test
 ```
